@@ -1,5 +1,14 @@
 # AI-Driven Network Intrusion Detection System
 
+## 🌐 Live Demo
+- **Dashboard:** https://threat-scan-ai.streamlit.app
+- **API:** https://nids-api-v0mx.onrender.com (interactive docs at `/docs`)
+
+> The API runs on a free cloud server that sleeps when idle. The first request after a break can take about a minute to wake up.
+
+**Architecture:** Streamlit dashboard → FastAPI (Render) → Random Forest model
+
+
 A machine-learning system that classifies network connections as **normal** or **attack**, trained on the NSL-KDD dataset with a Random Forest, and paired with a Streamlit dashboard that simulates live traffic monitoring.
 
 Built entirely on a MacBook with free tools, no hardware needed.
