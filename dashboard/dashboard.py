@@ -12,7 +12,7 @@ st.set_page_config(page_title="AI-Driven NIDS Dashboard", layout="wide")
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("sample_traffic.csv")
+    return pd.read_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sample_traffic.csv"))
 
 
 raw = load_data()
