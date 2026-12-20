@@ -4,3 +4,7 @@ KDDTrain+.txt
 KDDTest+.txt
 __pycache__/
 .ipynb_checkpoints/
+
+!nids_model.pkl
+!feature_columns.csv
+.DS_Store
